@@ -1,0 +1,215 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #021334;
+}
+
+header{
+    margin: 0;
+    text-align: center;
+    width: 100%;
+    color:#FDC787 ;
+    background-color: #275A91;
+}
+
+header h1{
+    font-family: Georgia, serif;
+    font-weight: bold;
+    font-size: 48px;
+    letter-spacing: 3px;
+}
+
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    align-items: flex-start;
+    width: 80%;
+    border: none;
+    padding: 10px;
+}
+
+section{
+    border: none;
+    align-items: center;
+    text-align: center;
+    flex: 1;
+    margin: 10px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    
+}
+
+section div{
+    padding: 10px;
+    text-align: center;
+    background-color:#275A91 ;
+    border-radius: 5px;
+    width: 100%;
+    color: whitesmoke;
+    border: 2px solid ;
+    border-color: #A5C5CC;
+    margin: 5px ;
+}
+
+
+#update-note{
+    margin: 10px 0;
+    height:200px;
+    width: 100%;
+    box-sizing: border-box;
+    background-color:  #d594b9;
+    color: #021334;
+    margin-bottom: 10px;
+    border: #995e7f solid 2px;
+}
+
+iframe{
+    border: none;
+    width: 100%;
+    height: 100%;
+    border-color:#A5C5CC ;
+    background-color: #d594b9;
+}
+
+.updates dl{
+    text-align: left;
+    color:#021334;
+}
+
+.updates dt{
+    font-weight: bold;
+}
+
+.updates dd{
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+
+aside{
+    width:20%;
+    border: none;
+    border-radius: 5px;
+    margin: 15px;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+aside div{
+     border-radius: 5px;
+     margin-top: 15px;
+}
+nav{    
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    padding: 5px;
+    margin-top: 10px;
+    background-color: #275A91;
+    color: whitesmoke;
+    border: 2px solid #A5C5CC;
+    
+}
+nav h3{
+    margin: 0;
+    padding: 5px 0;
+    font-size: 18px;
+    font-weight: bold;
+    color: #FDC787;
+    text-align: center;
+    background-color: #498ed8;
+}
+nav a{
+    margin:0;
+    margin-bottom: 5px;
+    text-decoration: none;
+    flex-wrap: wrap;
+    color: whitesmoke;
+}
+
+nav a:hover{
+    font-weight: bold;
+    color:#d594b9 ;
+    border-radius: 6px;
+  padding-left: 0.5rem;
+  transition: all 0.2s ease;
+}
+
+nav ul{
+    list-style-type: none;
+    padding: 0;
+    margin-left: 10px;
+    
+}
+
+aside div{
+    margin: 10px 0;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background-color: #275A91;
+    color: whitesmoke;
+    border: 2px solid #A5C5CC;
+}
+
+.about-me{
+    text-align: left;
+    padding: 1rem;
+}
+/* main list */
+.about-me > ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* main list items */
+.about-me > ul > li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #498ed8;
+}
+
+/* remove border from last item */
+.about-me > ul > li:last-child {
+  border-bottom: none;
+}
+
+/* labels like Age, Gender, etc */
+.about-me strong {
+  color: #d594b9; /* purple accent */
+  font-weight: 600;
+}
+
+/* hobbies sub-list */
+.about-me ul ul {
+  margin-top: 0.5rem;
+  padding-left: 1.5rem;
+}
+
+/* hobby items */
+.about-me ul ul li {
+  list-style: none;
+  padding: 0.25rem 0;
+  color: #FDC787;
+}
+
+/* optional hover effect */
+.about-me > ul > li:hover {
+  background-color: rgba(107, 79, 161, 0.05);
+  border-radius: 6px;
+  padding-left: 0.5rem;
+  transition: all 0.2s ease;
+}
+
+.about-me > ul > ul > li:hover {
+  background-color: rgba(107, 79, 161, 0.05);
+  border-radius: 6px;
+  padding-left: 0.5rem;
+  transition: all 0.2s ease;
+}
